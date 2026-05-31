@@ -1,20 +1,23 @@
-<!-- Banner / Header -->
-<h1 align="center">Hi 👋, I'm Abdelaziz Rass</h1>
-<h3 align="center">🚀 Mobile Application Developer | Flutter Enthusiast 📱</h3>
-
-<!-- Profile Views & Followers -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=3bdelazizrs&label=Profile%20views&color=ff69b4&style=flat" alt="3bdelazizrs" />
-</p>
-
+# Hi, I'm Abdelaziz Rass 👋
+ 
+**Mobile Developer — Flutter | iOS & Android**
+ 
+I build production mobile apps with Flutter. Over the last 2+ years I've designed, developed, and shipped **6+ apps** to Google Play and the App Store — spanning multi-service marketplaces, health tracking, on-demand booking, and tutoring platforms.
+ 
+I care about clean architecture, smooth UX, and apps that actually ship and stay maintainable.
+ 
+📍 Agadir, Morocco · 🌍 Open to remote roles (CET-aligned) · 🗣️ Arabic · French · English
+ 
 ---
 
-### 🌟 About Me  
-- 💻 Passionate about building **beautiful, performant, and user-friendly mobile apps**.  
-- 🎯 Specialized in **Flutter** (iOS & Android), Firebase, and modern mobile tools.  
-- 🌍 Love creating apps that solve **real-world problems** and deliver **smooth UX**.  
-- 📚 Currently exploring **AI-powered mobile experiences** and **cross-platform design**.  
-
+### What I work with
+ 
+**Languages & Frameworks:** Flutter · Dart · Java · SQL
+**State & Architecture:** BLoC · Riverpod · Provider · layered / clean architecture
+**Backend & Data:** Firebase (Auth, Firestore, Cloud Messaging) · REST APIs · SQLite · MySQL
+**Integrations:** Google Maps SDK · Push notifications · Google / Apple / OTP auth · NFC
+**Tooling:** Git · GitHub · Google Play Console · App Store Connect
+ 
 ---
 
 ### 🔧 Languages & Tools  
@@ -36,20 +39,16 @@
 
 ### 🏆 Achievements  
 
-- 🚀 Published **5+ apps** on Google Play & App Store.  
+- 🚀 Published **7+ apps** on Google Play & App Store.  
 - 💡 Built **AI-powered** mobile app prototypes.  
 - ⭐ Contributed to **open-source Flutter packages**.  
 - 🏅 Regularly share **Flutter tips & UI/UX experiments**.  
-
+> 📲 Store links on my [LinkedIn](https://linkedin.com/in/abdelazizrass) — happy to share on request.
+ 
 ---
-
-### 🤝 Connect with Me  
-<p align="left">
-  <a href="https://linkedin.com/in/abdelazizrass" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdelazizrass" height="30" width="40" />
-  </a>
-</p>
-
----
-
-✨ *“Code is like love; it should be entered into with abandon or not at all.”*  
+ 
+### Let's connect
+ 
+[LinkedIn](https://linkedin.com/in/abdelazizrass) · 📧 3bdelazizrass@gmail.com
+ 
+🌱 *Currently going deeper on testing, CI/CD, and clean architecture.* 
