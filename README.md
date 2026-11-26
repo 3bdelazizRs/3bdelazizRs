@@ -38,16 +38,6 @@ I care about clean architecture, smooth UX, and apps that actually ship and stay
 
 ---
 
-### 📱 Selected apps on Google Play
-
-| App | What it does |
-|---|---|
-| [**MotoRush Client**](https://play.google.com/store/apps/details?id=com.motorush.client) | Multi-service platform (mobility, delivery, e-commerce) with real-time location tracking, Google Maps SDK and OTP sign-in |
-| [**Diabolus**](https://play.google.com/store/apps/details?id=com.boulivan.diabolus.app) | Diabetes management: insulin dose calculation and daily tracking, offline-first with sync when back online |
-| [**WashRoc**](https://play.google.com/store/apps/details?id=com.washroc.app) | On-demand car wash booking with location-based service search and real-time push notifications |
-| [**Profey**](https://play.google.com/store/apps/details?id=com.profey.app) | Private tutoring marketplace: search teachers by subject and city, compare profiles, reviews and rates |
-
----
 
 ### Let's connect
 
